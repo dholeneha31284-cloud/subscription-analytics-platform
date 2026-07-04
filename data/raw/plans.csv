@@ -1,0 +1,6 @@
+plan_id,plan_name,monthly_fee
+1,Basic,499
+2,Standard,999
+3,Premium,1999
+4,Enterprise,4999
+5,Student,299

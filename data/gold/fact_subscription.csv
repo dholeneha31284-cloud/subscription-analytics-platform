@@ -1,0 +1,250 @@
+plan_id,customer_id,subscription_id,status,start_date,customer_name,city,country,plan_name,monthly_fee
+1,164,1,Active,2024-12-05,Kelly Stephens,South Nicole,India,Basic,499
+3,190,2,Active,2025-11-23,Debra Roberts,Cookton,India,Premium,1999
+2,58,3,Active,2024-07-05,Latoya Ortega,Lake Alexandermouth,India,Standard,999
+5,174,4,Active,2025-07-02,Jesus Macias,Josemouth,India,Student,299
+4,152,5,Active,2025-09-24,Peter Hart,Port Karen,India,Enterprise,4999
+1,8,6,Active,2026-01-16,John Wilson,West Lindsay,India,Basic,499
+5,60,7,Active,2025-12-27,Jessica Smith,Herreraside,India,Student,299
+2,144,8,Cancelled,2024-10-11,Kyle Scott,East Miguel,India,Standard,999
+4,57,9,Cancelled,2024-10-25,James Soto,West Patriciaberg,India,Enterprise,4999
+2,2,10,Cancelled,2025-08-24,Richard Roberts,South Michaelbury,India,Standard,999
+3,88,11,Active,2025-02-06,Kathryn Davis,Port David,India,Premium,1999
+3,56,12,Active,2026-04-22,Ruth Kaufman,West William,India,Premium,1999
+4,24,13,Active,2024-10-30,Megan Walker,South Javier,India,Enterprise,4999
+3,92,14,Cancelled,2026-01-05,John Fox,New Jessicaville,India,Premium,1999
+4,12,15,Active,2024-08-21,Tyler Payne,Contrerasport,India,Enterprise,4999
+5,161,17,Cancelled,2025-08-08,Daniel Smith,North John,India,Student,299
+2,148,18,Active,2024-08-08,Jason Drake,Cohenberg,India,Standard,999
+2,12,19,Cancelled,2025-12-17,Tyler Payne,Contrerasport,India,Standard,999
+2,21,20,Active,2025-10-28,Chad Munoz,Unknown,India,Standard,999
+3,98,21,Cancelled,2025-07-15,Mark Myers,Berryberg,India,Premium,1999
+3,163,22,Active,2026-02-14,Joshua Smith,Penafurt,India,Premium,1999
+3,95,23,Active,2024-09-08,Ronald Wallace,Donnaville,India,Premium,1999
+3,172,24,Active,2025-12-14,William Wells,Wilsonport,India,Premium,1999
+2,156,25,Active,2025-04-09,Rebecca Perez,Thorntonton,India,Standard,999
+4,42,26,Cancelled,2025-03-12,Ryan Dudley,East Helen,India,Enterprise,4999
+5,70,27,Active,2024-09-25,Tommy Dunn,Port Bianca,India,Student,299
+3,176,28,Active,2025-05-15,Brian Baker,Sanfordport,India,Premium,1999
+1,59,29,Cancelled,2024-08-08,Wanda Hodge,North April,India,Basic,499
+3,103,30,Active,2025-11-25,William Smith,East Randallport,India,Premium,1999
+5,55,31,Cancelled,2025-08-23,Jordan Estrada,North Pamelamouth,India,Student,299
+4,55,32,Cancelled,2024-09-16,Jordan Estrada,North Pamelamouth,India,Enterprise,4999
+4,165,33,Active,2025-11-23,Michael Smith,South Amanda,India,Enterprise,4999
+2,68,34,Active,2025-06-27,Michael Guerrero,South Brooke,India,Standard,999
+5,191,35,Cancelled,2026-01-03,Haley Diaz,Moorestad,India,Student,299
+5,192,36,Cancelled,2024-11-12,Keith Mcdowell,West Alexis,India,Student,299
+4,150,37,Cancelled,2025-05-05,Michael Knight,South Jennifer,India,Enterprise,4999
+2,57,38,Cancelled,2026-01-11,James Soto,West Patriciaberg,India,Standard,999
+1,24,39,Active,2026-01-09,Megan Walker,South Javier,India,Basic,499
+2,40,40,Cancelled,2025-04-07,Luis Schmidt,Jaredview,India,Standard,999
+1,153,41,Cancelled,2025-04-28,David King,Port Andrew,India,Basic,499
+5,98,42,Cancelled,2024-10-19,Mark Myers,Berryberg,India,Student,299
+3,136,43,Active,2024-11-20,Carrie Williams,Victorialand,India,Premium,1999
+1,175,44,Cancelled,2025-07-18,Mark Watts,Adamview,India,Basic,499
+3,197,45,Active,2024-09-02,Justin Small,Mccannbury,India,Premium,1999
+4,76,46,Active,2025-06-17,Elizabeth Edwards,Deannamouth,India,Enterprise,4999
+1,117,47,Cancelled,2025-02-02,Samuel Roberts,New Paula,India,Basic,499
+2,129,48,Active,2026-02-28,Pamela Robinson,Smithmouth,India,Standard,999
+3,161,49,Active,2026-05-16,Daniel Smith,North John,India,Premium,1999
+3,40,50,Active,2025-08-22,Luis Schmidt,Jaredview,India,Premium,1999
+5,139,51,Active,2025-02-05,Andrew Shaffer,North Eddie,India,Student,299
+3,154,52,Cancelled,2025-02-16,James Adams,Lewisfurt,India,Premium,1999
+1,5,53,Cancelled,2025-01-03,Eric Williams,West Dana,India,Basic,499
+2,79,54,Active,2024-07-15,Andrea Velazquez DVM,New Tiffany,India,Standard,999
+5,62,55,Active,2026-04-04,Carla Benson,Allisonbury,India,Student,299
+4,22,56,Active,2026-02-17,Joseph Neal,Davenportborough,India,Enterprise,4999
+5,195,57,Active,2026-03-03,Kathryn Cole,East Jack,India,Student,299
+4,33,58,Active,2024-08-23,Jasmine Johnson,Cindyland,India,Enterprise,4999
+5,68,59,Cancelled,2024-09-25,Michael Guerrero,South Brooke,India,Student,299
+5,55,60,Active,2024-08-01,Jordan Estrada,North Pamelamouth,India,Student,299
+3,183,61,Cancelled,2025-10-04,James Potter,Campbellbury,India,Premium,1999
+3,172,62,Cancelled,2025-07-15,William Wells,Wilsonport,India,Premium,1999
+4,133,63,Active,2025-11-12,David James,Katherinechester,India,Enterprise,4999
+2,64,64,Active,2024-09-07,Suzanne Montgomery,Tracyside,India,Standard,999
+1,87,65,Active,2024-09-30,Marie Morrison,New Matthewmouth,India,Basic,499
+2,151,66,Active,2026-01-29,Leah Bennett,South Robertview,India,Standard,999
+1,19,67,Active,2025-02-22,Brandon Luna,Ashleybury,India,Basic,499
+1,18,68,Cancelled,2025-06-27,Megan Marshall,Leebury,India,Basic,499
+5,19,69,Active,2025-10-05,Brandon Luna,Ashleybury,India,Student,299
+4,72,70,Active,2025-05-25,Roger Palmer,Morganberg,India,Enterprise,4999
+2,139,71,Cancelled,2024-10-20,Andrew Shaffer,North Eddie,India,Standard,999
+4,63,72,Cancelled,2025-08-04,Dean Barber,Melindaton,India,Enterprise,4999
+1,49,73,Active,2024-08-28,Melanie Barry,Phillipshaven,India,Basic,499
+4,169,74,Cancelled,2026-01-17,Katelyn Smith,Elizabethhaven,India,Enterprise,4999
+4,109,75,Cancelled,2025-05-19,David Williams,Victoriaport,India,Enterprise,4999
+1,187,76,Active,2024-11-08,Brandi Johnson,Clintonton,India,Basic,499
+4,16,77,Cancelled,2025-12-23,Misty Tucker,Pettyborough,India,Enterprise,4999
+2,28,78,Active,2025-03-17,Thomas Hall,Brandiport,India,Standard,999
+5,49,79,Cancelled,2025-07-12,Melanie Barry,Phillipshaven,India,Student,299
+4,36,80,Active,2024-12-07,Vanessa Hill,South Dan,India,Enterprise,4999
+4,72,81,Active,2026-03-25,Roger Palmer,Morganberg,India,Enterprise,4999
+4,20,82,Active,2025-11-03,Andrew Russell,Jonesburgh,India,Enterprise,4999
+5,13,83,Active,2025-11-30,Bernard Petty,Franklinview,India,Student,299
+2,24,84,Active,2026-06-01,Megan Walker,South Javier,India,Standard,999
+4,105,85,Cancelled,2024-07-13,Mark Meyer,Port Aaronbury,India,Enterprise,4999
+4,55,86,Active,2024-11-27,Jordan Estrada,North Pamelamouth,India,Enterprise,4999
+4,43,87,Active,2024-09-23,Devin Ortiz,Sabrinaton,India,Enterprise,4999
+3,100,88,Cancelled,2025-07-20,Renee Graves,East Rebeccaberg,India,Premium,1999
+4,74,89,Cancelled,2024-08-15,Matthew Williams,Christinefurt,India,Enterprise,4999
+2,40,90,Cancelled,2025-04-18,Luis Schmidt,Jaredview,India,Standard,999
+1,56,91,Active,2024-09-14,Ruth Kaufman,West William,India,Basic,499
+3,192,92,Active,2025-01-08,Keith Mcdowell,West Alexis,India,Premium,1999
+5,13,93,Cancelled,2024-09-26,Bernard Petty,Franklinview,India,Student,299
+5,129,94,Active,2024-07-31,Pamela Robinson,Smithmouth,India,Student,299
+5,15,95,Active,2025-04-07,Karen Lee,North Johnmouth,India,Student,299
+1,48,96,Active,2026-04-26,Michael Hall,Reedfort,India,Basic,499
+2,173,97,Cancelled,2025-05-26,Bryan Stout,East Anthonyfurt,India,Standard,999
+5,31,98,Active,2025-05-08,Donna Mccoy,South Courtneyfort,India,Student,299
+5,149,99,Active,2024-10-16,Christopher Stephens,Port Dianeburgh,India,Student,299
+1,159,100,Cancelled,2025-06-11,Veronica Rowe,West Joshua,India,Basic,499
+5,169,101,Cancelled,2026-05-06,Katelyn Smith,Elizabethhaven,India,Student,299
+2,67,102,Cancelled,2025-10-22,David Smith,East Timothytown,India,Standard,999
+3,62,103,Cancelled,2025-04-25,Carla Benson,Allisonbury,India,Premium,1999
+3,34,104,Cancelled,2025-05-04,Dylan Williams,Lake Robertfort,India,Premium,1999
+1,81,105,Active,2025-01-26,Becky Bolton,Donovanport,India,Basic,499
+5,118,106,Active,2025-12-05,Ray Murray,Woodsville,India,Student,299
+5,19,107,Active,2025-12-07,Brandon Luna,Ashleybury,India,Student,299
+3,130,108,Active,2025-11-10,Joseph Cox,East Christinaland,India,Premium,1999
+1,90,109,Active,2024-11-10,Melissa Velasquez,Robinsonhaven,India,Basic,499
+3,95,110,Active,2024-08-20,Ronald Wallace,Donnaville,India,Premium,1999
+5,113,111,Cancelled,2025-08-25,Joshua Hancock,Madelineberg,India,Student,299
+5,157,112,Active,2026-06-01,Ricky Carter,Katieborough,India,Student,299
+5,171,113,Cancelled,2026-04-15,Anthony Garcia,Janicebury,India,Student,299
+1,170,114,Active,2024-10-13,Jennifer Velazquez,West Christopherview,India,Basic,499
+1,68,115,Active,2025-02-12,Michael Guerrero,South Brooke,India,Basic,499
+5,191,116,Active,2025-11-27,Haley Diaz,Moorestad,India,Student,299
+3,70,117,Active,2025-07-17,Tommy Dunn,Port Bianca,India,Premium,1999
+3,184,118,Active,2025-01-25,Abigail Nicholson,Marquezland,India,Premium,1999
+3,176,119,Cancelled,2024-09-17,Brian Baker,Sanfordport,India,Premium,1999
+1,65,120,Active,2026-01-04,Todd Ortiz,Alexanderstad,India,Basic,499
+4,163,121,Cancelled,2025-11-07,Joshua Smith,Penafurt,India,Enterprise,4999
+1,12,122,Cancelled,2026-04-17,Tyler Payne,Contrerasport,India,Basic,499
+2,198,123,Cancelled,2026-04-14,Nicole Webb,Kentville,India,Standard,999
+4,42,124,Cancelled,2024-09-07,Ryan Dudley,East Helen,India,Enterprise,4999
+1,144,125,Active,2024-07-20,Kyle Scott,East Miguel,India,Basic,499
+2,20,126,Active,2024-12-23,Andrew Russell,Jonesburgh,India,Standard,999
+5,95,127,Active,2025-11-15,Ronald Wallace,Donnaville,India,Student,299
+2,111,128,Active,2024-07-09,Linda Vaughn,Reynoldsstad,India,Standard,999
+3,79,129,Active,2025-04-17,Andrea Velazquez DVM,New Tiffany,India,Premium,1999
+2,92,130,Active,2024-10-13,John Fox,New Jessicaville,India,Standard,999
+1,171,131,Cancelled,2025-11-10,Anthony Garcia,Janicebury,India,Basic,499
+5,200,132,Cancelled,2025-12-13,Nicholas Hill,North Georgefurt,India,Student,299
+2,159,133,Active,2026-05-16,Veronica Rowe,West Joshua,India,Standard,999
+2,42,134,Cancelled,2025-12-26,Ryan Dudley,East Helen,India,Standard,999
+2,7,135,Cancelled,2025-06-02,Eric Perkins,Cassandratown,India,Standard,999
+2,106,136,Cancelled,2024-08-05,Amy Rodriguez,Nicholeport,India,Standard,999
+1,41,137,Cancelled,2024-12-05,Bradley Haynes,Haleyport,India,Basic,499
+4,10,138,Active,2025-03-08,Melvin Cox,Port James,India,Enterprise,4999
+4,52,139,Cancelled,2026-01-15,Patricia Morrow,Kristaview,India,Enterprise,4999
+2,79,140,Active,2024-10-28,Andrea Velazquez DVM,New Tiffany,India,Standard,999
+2,7,141,Cancelled,2025-05-11,Eric Perkins,Cassandratown,India,Standard,999
+3,85,142,Active,2025-10-19,Brandy Gill,Lake Peggy,India,Premium,1999
+3,198,143,Cancelled,2025-03-26,Nicole Webb,Kentville,India,Premium,1999
+5,165,144,Cancelled,2025-08-16,Michael Smith,South Amanda,India,Student,299
+5,174,145,Cancelled,2025-11-22,Jesus Macias,Josemouth,India,Student,299
+1,8,146,Cancelled,2026-02-11,John Wilson,West Lindsay,India,Basic,499
+5,46,147,Cancelled,2024-09-04,Kevin Castro,Christopherstad,India,Student,299
+1,10,148,Cancelled,2026-04-28,Melvin Cox,Port James,India,Basic,499
+3,89,149,Cancelled,2024-10-05,Randy Chavez,West Haley,India,Premium,1999
+5,156,150,Active,2024-11-14,Rebecca Perez,Thorntonton,India,Student,299
+5,99,151,Active,2025-04-28,Amber Mcpherson,Armstrongfurt,India,Student,299
+1,66,152,Cancelled,2024-08-18,Ashley Brown,West Allen,India,Basic,499
+5,1,153,Active,2025-04-04,Leslie Hartman,Stanleyberg,India,Student,299
+4,94,154,Active,2025-04-18,Ms. Megan Delgado DDS,South Crystal,India,Enterprise,4999
+3,171,155,Cancelled,2025-05-25,Anthony Garcia,Janicebury,India,Premium,1999
+1,170,156,Cancelled,2026-06-02,Jennifer Velazquez,West Christopherview,India,Basic,499
+3,130,157,Cancelled,2025-02-13,Joseph Cox,East Christinaland,India,Premium,1999
+4,84,158,Cancelled,2024-12-19,Autumn Williams,Lake Julianville,India,Enterprise,4999
+2,142,159,Active,2024-10-15,Patrick Boyer,New Christopher,India,Standard,999
+4,108,160,Active,2025-03-15,Dana Jackson,Scottmouth,India,Enterprise,4999
+5,158,161,Cancelled,2025-06-06,Robert Allison,Patrickfurt,India,Student,299
+5,104,162,Active,2025-08-19,Eugene Alexander,Tammymouth,India,Student,299
+3,78,163,Active,2026-02-18,Kristen Ford,Miguelborough,India,Premium,1999
+5,111,164,Cancelled,2025-07-06,Linda Vaughn,Reynoldsstad,India,Student,299
+4,120,165,Cancelled,2025-08-04,Jessica Robinson,Danielland,India,Enterprise,4999
+2,173,166,Cancelled,2024-08-02,Bryan Stout,East Anthonyfurt,India,Standard,999
+2,189,167,Active,2025-09-01,John Guzman,East Cassandra,India,Standard,999
+5,73,168,Cancelled,2025-06-07,Christopher Gomez,South Pamelashire,India,Student,299
+2,24,169,Cancelled,2024-10-10,Megan Walker,South Javier,India,Standard,999
+2,58,170,Active,2026-04-26,Latoya Ortega,Lake Alexandermouth,India,Standard,999
+1,7,171,Active,2026-05-29,Eric Perkins,Cassandratown,India,Basic,499
+5,122,172,Active,2025-10-31,Tanya Ford,North Melanieview,India,Student,299
+4,117,173,Active,2025-04-21,Samuel Roberts,New Paula,India,Enterprise,4999
+4,184,174,Cancelled,2025-05-06,Abigail Nicholson,Marquezland,India,Enterprise,4999
+2,103,175,Active,2025-10-25,William Smith,East Randallport,India,Standard,999
+1,168,176,Active,2024-11-18,Debbie Smith,Carriefort,India,Basic,499
+4,200,177,Active,2024-10-15,Nicholas Hill,North Georgefurt,India,Enterprise,4999
+5,46,178,Cancelled,2026-04-01,Kevin Castro,Christopherstad,India,Student,299
+5,13,179,Active,2024-09-30,Bernard Petty,Franklinview,India,Student,299
+4,32,180,Active,2025-09-16,Cheryl Shelton,Martintown,India,Enterprise,4999
+5,119,181,Cancelled,2025-08-21,Brandon Brown DVM,North Charlene,India,Student,299
+4,194,182,Cancelled,2025-10-23,James Hunt,Kariborough,India,Enterprise,4999
+4,141,183,Active,2025-08-21,Brandy Garcia,South April,India,Enterprise,4999
+4,191,184,Cancelled,2024-07-06,Haley Diaz,Moorestad,India,Enterprise,4999
+2,67,185,Cancelled,2025-09-07,David Smith,East Timothytown,India,Standard,999
+5,197,186,Cancelled,2025-01-01,Justin Small,Mccannbury,India,Student,299
+2,161,187,Cancelled,2025-02-21,Daniel Smith,North John,India,Standard,999
+1,113,188,Cancelled,2024-08-04,Joshua Hancock,Madelineberg,India,Basic,499
+3,61,189,Cancelled,2026-03-14,Jason Gonzales,New Karen,India,Premium,1999
+5,82,190,Active,2024-07-30,Patricia Drake DVM,West Francis,India,Student,299
+2,36,191,Active,2026-03-26,Vanessa Hill,South Dan,India,Standard,999
+2,99,192,Active,2024-08-20,Amber Mcpherson,Armstrongfurt,India,Standard,999
+4,17,193,Cancelled,2025-04-06,Rebecca Hall,West Ann,India,Enterprise,4999
+5,85,194,Cancelled,2026-02-04,Brandy Gill,Lake Peggy,India,Student,299
+1,107,195,Active,2026-04-02,Brandon Gardner,North Lisa,India,Basic,499
+4,108,196,Active,2024-12-09,Dana Jackson,Scottmouth,India,Enterprise,4999
+5,196,197,Cancelled,2025-09-25,David Ruiz,Port Emma,India,Student,299
+1,123,198,Cancelled,2024-08-22,Nicole Johnson,Khanland,India,Basic,499
+4,77,199,Cancelled,2025-09-21,Sarah Mcdonald,Jesusshire,India,Enterprise,4999
+5,138,200,Active,2024-11-25,Amy Collins,Johnborough,India,Student,299
+2,125,201,Cancelled,2025-11-26,Janice Gardner,Johnmouth,India,Standard,999
+4,112,202,Active,2026-05-11,Jesse Martin,Port Robertshire,India,Enterprise,4999
+3,100,203,Cancelled,2026-05-10,Renee Graves,East Rebeccaberg,India,Premium,1999
+2,186,204,Cancelled,2025-01-30,Juan Johnson,Williammouth,India,Standard,999
+5,33,205,Active,2024-09-26,Jasmine Johnson,Cindyland,India,Student,299
+5,101,206,Active,2026-03-31,Michelle Miller,South Scott,India,Student,299
+4,22,207,Active,2026-04-15,Joseph Neal,Davenportborough,India,Enterprise,4999
+2,119,208,Active,2024-11-18,Brandon Brown DVM,North Charlene,India,Standard,999
+4,67,209,Cancelled,2026-01-12,David Smith,East Timothytown,India,Enterprise,4999
+4,55,210,Cancelled,2026-03-03,Jordan Estrada,North Pamelamouth,India,Enterprise,4999
+4,87,211,Cancelled,2025-11-01,Marie Morrison,New Matthewmouth,India,Enterprise,4999
+4,193,212,Cancelled,2026-02-17,Christopher Burton,South Jessica,India,Enterprise,4999
+4,21,213,Active,2025-03-07,Chad Munoz,Unknown,India,Enterprise,4999
+5,192,214,Active,2025-05-22,Keith Mcdowell,West Alexis,India,Student,299
+2,90,215,Active,2025-06-15,Melissa Velasquez,Robinsonhaven,India,Standard,999
+1,200,216,Active,2024-08-07,Nicholas Hill,North Georgefurt,India,Basic,499
+2,64,217,Active,2024-07-24,Suzanne Montgomery,Tracyside,India,Standard,999
+2,160,218,Active,2025-03-23,Zachary Sullivan,Whitakerburgh,India,Standard,999
+4,33,219,Active,2025-03-25,Jasmine Johnson,Cindyland,India,Enterprise,4999
+2,145,220,Cancelled,2026-05-21,Lindsay Shaw,Trevorchester,India,Standard,999
+3,180,221,Cancelled,2026-03-06,Mrs. Emma Madden,Younghaven,India,Premium,1999
+5,43,222,Active,2025-04-07,Devin Ortiz,Sabrinaton,India,Student,299
+2,200,223,Cancelled,2025-05-22,Nicholas Hill,North Georgefurt,India,Standard,999
+5,28,224,Active,2025-05-23,Thomas Hall,Brandiport,India,Student,299
+5,80,225,Cancelled,2024-10-11,Melissa Marsh,Cohenton,India,Student,299
+2,102,226,Active,2024-08-08,Nicholas Rollins,Sanchezland,India,Standard,999
+2,152,227,Active,2025-11-26,Peter Hart,Port Karen,India,Standard,999
+3,179,228,Active,2025-05-10,Karen Pierce,Frankport,India,Premium,1999
+1,145,229,Cancelled,2025-12-19,Lindsay Shaw,Trevorchester,India,Basic,499
+4,137,230,Cancelled,2025-03-02,Timothy Martin,West Tiffany,India,Enterprise,4999
+5,18,231,Cancelled,2026-05-01,Megan Marshall,Leebury,India,Student,299
+4,4,232,Cancelled,2025-04-23,Kelli Williams,New Williammouth,India,Enterprise,4999
+4,28,233,Cancelled,2025-06-23,Thomas Hall,Brandiport,India,Enterprise,4999
+4,163,234,Active,2025-02-24,Joshua Smith,Penafurt,India,Enterprise,4999
+2,112,235,Cancelled,2026-05-15,Jesse Martin,Port Robertshire,India,Standard,999
+5,158,236,Cancelled,2025-08-11,Robert Allison,Patrickfurt,India,Student,299
+4,120,237,Cancelled,2025-06-20,Jessica Robinson,Danielland,India,Enterprise,4999
+2,83,238,Active,2026-05-08,Jamie Ferguson,Riverashire,India,Standard,999
+4,72,239,Active,2024-09-28,Roger Palmer,Morganberg,India,Enterprise,4999
+4,193,240,Cancelled,2026-02-23,Christopher Burton,South Jessica,India,Enterprise,4999
+1,87,241,Cancelled,2025-04-08,Marie Morrison,New Matthewmouth,India,Basic,499
+2,84,242,Cancelled,2025-01-26,Autumn Williams,Lake Julianville,India,Standard,999
+3,55,243,Cancelled,2024-09-05,Jordan Estrada,North Pamelamouth,India,Premium,1999
+3,88,244,Cancelled,2025-11-01,Kathryn Davis,Port David,India,Premium,1999
+1,143,245,Active,2025-11-14,Laura Ramirez,Juanstad,India,Basic,499
+2,22,246,Cancelled,2025-10-04,Joseph Neal,Davenportborough,India,Standard,999
+5,126,247,Active,2024-10-13,Ann Robles,Port Jeffreychester,India,Student,299
+4,177,248,Cancelled,2026-03-23,Mary Boyd,East Kathrynburgh,India,Enterprise,4999
+1,115,249,Active,2026-04-05,Mark Thornton,Meganside,India,Basic,499
+2,76,250,Cancelled,2025-05-29,Elizabeth Edwards,Deannamouth,India,Standard,999

@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_plan
+    columns:
+      - name: plan_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_subscription
+    columns:
+      - name: subscription_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_payment
+    columns:
+      - name: payment_id
+        tests:
+          - unique
+          - not_null

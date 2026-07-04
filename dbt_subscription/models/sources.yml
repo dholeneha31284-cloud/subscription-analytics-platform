@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    database: SUBSCRIPTION_DB
+    schema: RAW
+
+    tables:
+      - name: DIM_CUSTOMER
+      - name: DIM_PLAN
+      - name: FACT_SUBSCRIPTION
+      - name: FACT_PAYMENT
+      - name: KPI_SUMMARY

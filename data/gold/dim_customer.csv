@@ -1,0 +1,200 @@
+customer_id,customer_name,city,country
+28,Thomas Hall,Brandiport,India
+29,Carol Richardson,North Crystal,India
+30,Michelle Washington,Brendaburgh,India
+33,Jasmine Johnson,Cindyland,India
+93,Jeremy Bender,New Sean,India
+151,Leah Bennett,South Robertview,India
+171,Anthony Garcia,Janicebury,India
+200,Nicholas Hill,North Georgefurt,India
+9,Cristian Gonzalez,East Anthonyside,India
+32,Cheryl Shelton,Martintown,India
+49,Melanie Barry,Phillipshaven,India
+59,Wanda Hodge,North April,India
+65,Todd Ortiz,Alexanderstad,India
+69,Sara Jones,New Lindsey,India
+76,Elizabeth Edwards,Deannamouth,India
+95,Ronald Wallace,Donnaville,India
+102,Nicholas Rollins,Sanchezland,India
+129,Pamela Robinson,Smithmouth,India
+138,Amy Collins,Johnborough,India
+154,James Adams,Lewisfurt,India
+159,Veronica Rowe,West Joshua,India
+175,Mark Watts,Adamview,India
+191,Haley Diaz,Moorestad,India
+14,Bradley Harper,New Lisa,India
+17,Rebecca Hall,West Ann,India
+35,Danielle Skinner,East Joseph,India
+63,Dean Barber,Melindaton,India
+100,Renee Graves,East Rebeccaberg,India
+104,Eugene Alexander,Tammymouth,India
+128,Debbie Clark,East Charlestown,India
+170,Jennifer Velazquez,West Christopherview,India
+172,William Wells,Wilsonport,India
+3,Nathan Vincent,New Stephen,India
+45,Justin Bentley,Angelafurt,India
+78,Kristen Ford,Miguelborough,India
+106,Amy Rodriguez,Nicholeport,India
+109,David Williams,Victoriaport,India
+111,Linda Vaughn,Reynoldsstad,India
+114,Bobby Rasmussen,Pattonborough,India
+131,David Smith,South Heather,India
+143,Laura Ramirez,Juanstad,India
+145,Lindsay Shaw,Trevorchester,India
+4,Kelli Williams,New Williammouth,India
+19,Brandon Luna,Ashleybury,India
+23,Olivia Hendricks,West Katherine,India
+61,Jason Gonzales,New Karen,India
+81,Becky Bolton,Donovanport,India
+117,Samuel Roberts,New Paula,India
+163,Joshua Smith,Penafurt,India
+165,Michael Smith,South Amanda,India
+169,Katelyn Smith,Elizabethhaven,India
+182,Michelle Jenkins,East Nicolefurt,India
+183,James Potter,Campbellbury,India
+184,Abigail Nicholson,Marquezland,India
+193,Christopher Burton,South Jessica,India
+6,Nicholas Lin,Thompsontown,India
+80,Melissa Marsh,Cohenton,India
+101,Michelle Miller,South Scott,India
+108,Dana Jackson,Scottmouth,India
+110,Michelle Allison,Amandatown,India
+120,Jessica Robinson,Danielland,India
+121,Brittany Ramirez,New Sara,India
+139,Andrew Shaffer,North Eddie,India
+164,Kelly Stephens,South Nicole,India
+190,Debra Roberts,Cookton,India
+195,Kathryn Cole,East Jack,India
+24,Megan Walker,South Javier,India
+38,Andrew Bennett,New Jonathanborough,India
+46,Kevin Castro,Christopherstad,India
+83,Jamie Ferguson,Riverashire,India
+87,Marie Morrison,New Matthewmouth,India
+118,Ray Murray,Woodsville,India
+125,Janice Gardner,Johnmouth,India
+132,Kim Barnett,North Angelchester,India
+137,Timothy Martin,West Tiffany,India
+173,Bryan Stout,East Anthonyfurt,India
+176,Brian Baker,Sanfordport,India
+186,Juan Johnson,Williammouth,India
+194,James Hunt,Kariborough,India
+13,Bernard Petty,Franklinview,India
+20,Andrew Russell,Jonesburgh,India
+39,Jessica Bennett,Port Leroyland,India
+58,Latoya Ortega,Lake Alexandermouth,India
+70,Tommy Dunn,Port Bianca,India
+98,Mark Myers,Berryberg,India
+123,Nicole Johnson,Khanland,India
+124,Joseph Hayes,Olsonburgh,India
+126,Ann Robles,Port Jeffreychester,India
+133,David James,Katherinechester,India
+134,Alyssa May,Jameshaven,India
+135,Jonathan Anderson,Port Stephanie,India
+146,Heather Mills,South Gary,India
+155,Ethan Moore,Ryanton,India
+181,Shawn Greene,South Christopherside,India
+187,Brandi Johnson,Clintonton,India
+199,Susan Russell,East Aprilville,India
+2,Richard Roberts,South Michaelbury,India
+12,Tyler Payne,Contrerasport,India
+26,Christopher Lewis,Sharonton,India
+42,Ryan Dudley,East Helen,India
+48,Michael Hall,Reedfort,India
+67,David Smith,East Timothytown,India
+73,Christopher Gomez,South Pamelashire,India
+88,Kathryn Davis,Port David,India
+91,David Mcbride,Ortizburgh,India
+107,Brandon Gardner,North Lisa,India
+152,Peter Hart,Port Karen,India
+156,Rebecca Perez,Thorntonton,India
+22,Joseph Neal,Davenportborough,India
+36,Vanessa Hill,South Dan,India
+40,Luis Schmidt,Jaredview,India
+43,Devin Ortiz,Sabrinaton,India
+66,Ashley Brown,West Allen,India
+75,Sheila Campbell,Susanmouth,India
+90,Melissa Velasquez,Robinsonhaven,India
+99,Amber Mcpherson,Armstrongfurt,India
+122,Tanya Ford,North Melanieview,India
+141,Brandy Garcia,South April,India
+142,Patrick Boyer,New Christopher,India
+168,Debbie Smith,Carriefort,India
+174,Jesus Macias,Josemouth,India
+185,Kimberly Mercado,Port Janice,India
+198,Nicole Webb,Kentville,India
+27,Brady Moore,East Holly,India
+50,Shelley Guzman,Westview,India
+55,Jordan Estrada,North Pamelamouth,India
+79,Andrea Velazquez DVM,New Tiffany,India
+84,Autumn Williams,Lake Julianville,India
+94,Ms. Megan Delgado DDS,South Crystal,India
+130,Joseph Cox,East Christinaland,India
+149,Christopher Stephens,Port Dianeburgh,India
+158,Robert Allison,Patrickfurt,India
+160,Zachary Sullivan,Whitakerburgh,India
+196,David Ruiz,Port Emma,India
+197,Justin Small,Mccannbury,India
+7,Eric Perkins,Cassandratown,India
+47,Melissa Jackson,Thomasport,India
+51,Samuel Bowers,Smithborough,India
+53,Carlos Martin,Lake Donnabury,India
+56,Ruth Kaufman,West William,India
+71,Lauren Jones,North Matthew,India
+74,Matthew Williams,Christinefurt,India
+77,Sarah Mcdonald,Jesusshire,India
+85,Brandy Gill,Lake Peggy,India
+86,Sarah Smith,Kathrynstad,India
+103,William Smith,East Randallport,India
+105,Mark Meyer,Port Aaronbury,India
+116,Patricia Fields,Kevinside,India
+147,Richard Nash,West Christinafort,India
+148,Jason Drake,Cohenberg,India
+162,Adam Jones,Cynthiaborough,India
+5,Eric Williams,West Dana,India
+8,John Wilson,West Lindsay,India
+15,Karen Lee,North Johnmouth,India
+25,Renee White,Stacyfurt,India
+31,Donna Mccoy,South Courtneyfort,India
+34,Dylan Williams,Lake Robertfort,India
+54,Madison Moore,Vasquezfort,India
+62,Carla Benson,Allisonbury,India
+92,John Fox,New Jessicaville,India
+161,Daniel Smith,North John,India
+166,April Moody,East Brendamouth,India
+178,Sharon Welch,Jasonchester,India
+1,Leslie Hartman,Stanleyberg,India
+10,Melvin Cox,Port James,India
+37,William Carr,East Raymond,India
+68,Michael Guerrero,South Brooke,India
+119,Brandon Brown DVM,North Charlene,India
+177,Mary Boyd,East Kathrynburgh,India
+180,Mrs. Emma Madden,Younghaven,India
+16,Misty Tucker,Pettyborough,India
+18,Megan Marshall,Leebury,India
+44,Dominic Oconnor,Wheelerland,India
+57,James Soto,West Patriciaberg,India
+60,Jessica Smith,Herreraside,India
+64,Suzanne Montgomery,Tracyside,India
+72,Roger Palmer,Morganberg,India
+82,Patricia Drake DVM,West Francis,India
+89,Randy Chavez,West Haley,India
+115,Mark Thornton,Meganside,India
+136,Carrie Williams,Victorialand,India
+140,Mandy King,Port Joe,India
+150,Michael Knight,South Jennifer,India
+153,David King,Port Andrew,India
+157,Ricky Carter,Katieborough,India
+188,Paul Webster,Johnberg,India
+189,John Guzman,East Cassandra,India
+21,Chad Munoz,Unknown,India
+41,Bradley Haynes,Haleyport,India
+52,Patricia Morrow,Kristaview,India
+96,Alexandria Smith,Port Carol,India
+97,Vincent Hernandez,East Christinaton,India
+112,Jesse Martin,Port Robertshire,India
+113,Joshua Hancock,Madelineberg,India
+127,Diane Ferguson,Jonesfurt,India
+144,Kyle Scott,East Miguel,India
+167,Yvonne Hunt,West Scott,India
+179,Karen Pierce,Frankport,India
+192,Keith Mcdowell,West Alexis,India
